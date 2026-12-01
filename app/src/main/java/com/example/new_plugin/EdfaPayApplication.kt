@@ -10,7 +10,7 @@ class EdfaPayApplication : Application() {
             EdfaPgSdk.enableLogs = BuildConfig.DEBUG
             EdfaPgSdk.initialize(
                 apiKey = "",
-                baseUrl = BuildConfig.EDFAPAY_BASE_URL,
+                baseUrl = "",
             )
         }
     }
